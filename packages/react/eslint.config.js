@@ -6,4 +6,20 @@ export default defineConfig(
   globalIgnores(["dist", "styled-system"]),
   config,
   configReact,
+  {
+    rules: {
+      "react-refresh/only-export-components": [
+        "error",
+        {
+          allowCompoundComponents: true,
+          allowConstantExport: true,
+          extraHOCs: [
+            "createConsumerComponent",
+            "createProviderComponent",
+            "createRecipeComponent",
+          ],
+        },
+      ],
+    },
+  },
 );
