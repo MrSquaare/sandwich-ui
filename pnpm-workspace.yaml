@@ -8,4 +8,7 @@ allowBuilds:
   sharp: true
   unrs-resolver: true
 
+minimumReleaseAgeExclude:
+  - "@mrsquaare/config@0.2.0"
+
 savePrefix: ""
