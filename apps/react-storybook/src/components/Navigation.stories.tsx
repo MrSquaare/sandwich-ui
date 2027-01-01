@@ -38,7 +38,7 @@ export const Default = meta.story({
     <Navigation {...args}>
       <NavigationList position={"left"}>
         <NavigationBrand asChild>
-          <a href={"#"}>My App</a>
+          <a href={"#top"}>My App</a>
         </NavigationBrand>
         <NavigationItem>
           <NavigationLink href={"#home"}>Home</NavigationLink>
@@ -87,7 +87,7 @@ export const CenteredLinks = meta.story({
     <Navigation {...args}>
       <NavigationList position={"left"}>
         <NavigationBrand asChild>
-          <a href={"#"}>My App</a>
+          <a href={"#top"}>My App</a>
         </NavigationBrand>
       </NavigationList>
       <NavigationList position={"center"}>
@@ -144,7 +144,7 @@ export const Sticky = meta.story({
     <Navigation {...args}>
       <NavigationList position={"left"}>
         <NavigationBrand asChild>
-          <a href={"#"}>My App</a>
+          <a href={"#top"}>My App</a>
         </NavigationBrand>
         <NavigationItem>
           <NavigationLink href={"#home"}>Home</NavigationLink>

@@ -1,35 +1,23 @@
-import type {
-  RecipeRuntimeFn,
-  SlotRecipeRuntimeFn,
-  SlotRecord,
-} from "@sandwich-ui/core/types";
+import type { RecipeRuntimeFn, SlotRecipeRuntimeFn, SlotRecord } from "@sandwich-ui/core/types";
+import type { ComponentProps, ComponentRef, ElementType } from "react";
 
 import { cx } from "@sandwich-ui/core/css";
-import {
-  type ComponentProps,
-  type ComponentRef,
-  createContext,
-  createElement,
-  type ElementType,
-  forwardRef,
-  useContext,
-} from "react";
+import { createContext, createElement, forwardRef, useContext } from "react";
 
-import { type ExtendedComponentProps, getComponentName } from "./react";
+import type { ExtendedComponentProps } from "./react";
+
+import { getComponentName, resolveClassName } from "./react";
 
 export type Recipe = ((props?: object) => string) &
   Pick<RecipeRuntimeFn, "splitVariantProps" | "variantMap">;
 
 export type VariantProps<TRecipe extends { variantMap: object }> = {
-  [
-    K in keyof TRecipe["variantMap"]
-  ]?: TRecipe["variantMap"][K] extends (infer TValue)[] ? TValue : never;
+  [K in keyof TRecipe["variantMap"]]?: TRecipe["variantMap"][K] extends (infer TValue)[]
+    ? TValue
+    : never;
 };
 
-export const createRecipeComponent = <
-  TRecipe extends Recipe,
-  TElement extends ElementType,
->(
+export const createRecipeComponent = <TRecipe extends Recipe, TElement extends ElementType>(
   recipe: TRecipe,
   element: TElement,
   displayName = `Recipe(${getComponentName(element)})`,
@@ -39,10 +27,7 @@ export const createRecipeComponent = <
     ExtendedComponentProps<TElement, VariantProps<TRecipe>>
   >((props, ref) => {
     const [variantProps, restProps] = recipe.splitVariantProps(props);
-    const className = cx(
-      recipe(variantProps),
-      "className" in restProps ? String(restProps["className"]) : undefined,
-    );
+    const className = cx(recipe(variantProps), resolveClassName(restProps));
 
     return createElement(element, {
       ...restProps,
@@ -56,9 +41,7 @@ export const createRecipeComponent = <
   return Component;
 };
 
-export type SlotRecipe<S extends string = string> = ((
-  props?: object,
-) => Record<S, string>) &
+export type SlotRecipe<S extends string = string> = ((props?: object) => Record<S, string>) &
   Pick<SlotRecipeRuntimeFn<S>, "splitVariantProps" | "variantMap">;
 
 export const createSlotRecipeComponentFactory = <
@@ -80,10 +63,7 @@ export const createSlotRecipeComponentFactory = <
     >((props, ref) => {
       const [variantProps, restProps] = recipe.splitVariantProps(props);
       const styles = recipe(variantProps);
-      const className = cx(
-        styles[slot],
-        "className" in restProps ? String(restProps["className"]) : undefined,
-      );
+      const className = cx(styles[slot], resolveClassName(restProps));
 
       return createElement(
         StylesContext.Provider,
@@ -108,12 +88,9 @@ export const createSlotRecipeComponentFactory = <
     slot: TSlot,
     displayName = `SlotRecipeConsumer(${getComponentName(element)})`,
   ) => {
-    const Component = forwardRef<
-      ComponentRef<TElement>,
-      ComponentProps<TElement>
-    >((props, ref) => {
+    const Component = forwardRef<ComponentRef<TElement>, ComponentProps<TElement>>((props, ref) => {
       const styles = useContext(StylesContext);
-      const className = cx(styles[slot], props.className);
+      const className = cx(styles[slot], resolveClassName(props));
 
       return createElement(element, {
         ...props,

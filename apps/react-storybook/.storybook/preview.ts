@@ -1,5 +1,4 @@
 import "./preview.css";
-
 import addonA11y from "@storybook/addon-a11y";
 import addonDocs from "@storybook/addon-docs";
 import addonLinks from "@storybook/addon-links";

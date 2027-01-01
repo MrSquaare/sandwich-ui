@@ -1,5 +1,7 @@
+import type { ComponentRef } from "react";
+
 import { ark } from "@ark-ui/react";
-import { type ComponentRef, forwardRef } from "react";
+import { forwardRef } from "react";
 
 import type { ExtendedComponentProps } from "../utilities/react";
 

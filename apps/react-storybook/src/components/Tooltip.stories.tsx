@@ -1,9 +1,4 @@
-import {
-  Tooltip,
-  TooltipContent,
-  TooltipPositioner,
-  TooltipTrigger,
-} from "@sandwich-ui/react";
+import { Tooltip, TooltipContent, TooltipPositioner, TooltipTrigger } from "@sandwich-ui/react";
 
 import preview from "../../.storybook/preview";
 

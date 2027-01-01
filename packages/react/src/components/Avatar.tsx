@@ -7,11 +7,7 @@ import { createSlotRecipeComponentFactory } from "../utilities/panda";
 
 const avatarFactory = createSlotRecipeComponentFactory(avatar);
 
-export const Avatar = avatarFactory.createProviderComponent(
-  ArkAvatar.AvatarRoot,
-  "root",
-  "Avatar",
-);
+export const Avatar = avatarFactory.createProviderComponent(ArkAvatar.AvatarRoot, "root", "Avatar");
 export type AvatarProps = ComponentProps<typeof Avatar>;
 export type AvatarRef = ComponentRef<typeof Avatar>;
 

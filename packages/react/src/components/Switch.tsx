@@ -7,11 +7,7 @@ import { createSlotRecipeComponentFactory } from "../utilities/panda";
 
 const switchFactory = createSlotRecipeComponentFactory(switchRecipe);
 
-export const Switch = switchFactory.createProviderComponent(
-  ArkSwitch.Root,
-  "root",
-  "Switch",
-);
+export const Switch = switchFactory.createProviderComponent(ArkSwitch.Root, "root", "Switch");
 export type SwitchProps = ComponentProps<typeof Switch>;
 export type SwitchRef = ComponentRef<typeof Switch>;
 

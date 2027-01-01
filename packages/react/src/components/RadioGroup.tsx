@@ -44,17 +44,9 @@ export const RadioGroupItemControl = radioGroupFactory.createConsumerComponent(
   "itemControl",
   "RadioGroupItemControl",
 );
-export type RadioGroupItemControlProps = ComponentProps<
-  typeof RadioGroupItemControl
->;
-export type RadioGroupItemControlRef = ComponentRef<
-  typeof RadioGroupItemControl
->;
+export type RadioGroupItemControlProps = ComponentProps<typeof RadioGroupItemControl>;
+export type RadioGroupItemControlRef = ComponentRef<typeof RadioGroupItemControl>;
 
 export const RadioGroupItemHiddenInput = ArkRadioGroup.ItemHiddenInput;
-export type RadioGroupItemHiddenInputProps = ComponentProps<
-  typeof RadioGroupItemHiddenInput
->;
-export type RadioGroupItemHiddenInputRef = ComponentRef<
-  typeof RadioGroupItemHiddenInput
->;
+export type RadioGroupItemHiddenInputProps = ComponentProps<typeof RadioGroupItemHiddenInput>;
+export type RadioGroupItemHiddenInputRef = ComponentRef<typeof RadioGroupItemHiddenInput>;

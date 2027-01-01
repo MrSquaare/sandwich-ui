@@ -6,8 +6,7 @@ export default defineConfig({
   integrations: [
     starlight({
       editLink: {
-        baseUrl:
-          "https://github.com/MrSquaare/sandwich-ui/edit/main/apps/docs/",
+        baseUrl: "https://github.com/MrSquaare/sandwich-ui/edit/main/apps/docs/",
       },
       sidebar: [
         {

@@ -61,9 +61,7 @@ export const Default = meta.story({
       <Card>
         <CardSection>
           <CardTitle>Create New Server</CardTitle>
-          <CardDescription>
-            Configure your virtual machine instance settings
-          </CardDescription>
+          <CardDescription>Configure your virtual machine instance settings</CardDescription>
         </CardSection>
 
         <CardSeparator />
@@ -94,9 +92,7 @@ export const Default = meta.story({
               <Field invalid>
                 <FieldLabel>Server Name</FieldLabel>
                 <Input defaultValue={"acme-web-01"} />
-                <FieldErrorText>
-                  Server name is already taken in this region.
-                </FieldErrorText>
+                <FieldErrorText>Server name is already taken in this region.</FieldErrorText>
               </Field>
 
               <Field>
@@ -138,9 +134,7 @@ export const Default = meta.story({
                   })}
                 >
                   <RadioGroupItemText>Developer Tier</RadioGroupItemText>
-                  <span
-                    className={css({ color: "text.muted", fontSize: "xs" })}
-                  >
+                  <span className={css({ color: "text.muted", fontSize: "xs" })}>
                     1 vCPU, 1GB RAM, 25GB SSD storage. $5/month.
                   </span>
                 </div>
@@ -156,9 +150,7 @@ export const Default = meta.story({
                   })}
                 >
                   <RadioGroupItemText>Standard Tier</RadioGroupItemText>
-                  <span
-                    className={css({ color: "text.muted", fontSize: "xs" })}
-                  >
+                  <span className={css({ color: "text.muted", fontSize: "xs" })}>
                     2 vCPU, 4GB RAM, 80GB SSD storage. $20/month.
                   </span>
                 </div>
@@ -168,9 +160,7 @@ export const Default = meta.story({
 
             <Field>
               <FieldLabel>Initialization Script (Optional)</FieldLabel>
-              <Textarea
-                placeholder={"#!/bin/bash\n# Enter shell commands here..."}
-              />
+              <Textarea placeholder={"#!/bin/bash\n# Enter shell commands here..."} />
               <FieldHelperText>
                 This script runs automatically when the instance boots up.
               </FieldHelperText>
@@ -232,9 +222,7 @@ export const Default = meta.story({
                   <CheckIcon />
                 </CheckboxIndicator>
               </CheckboxControl>
-              <CheckboxLabel>
-                I agree to the Server SLA and terms of service
-              </CheckboxLabel>
+              <CheckboxLabel>I agree to the Server SLA and terms of service</CheckboxLabel>
               <CheckboxHiddenInput />
             </Checkbox>
           </Field>

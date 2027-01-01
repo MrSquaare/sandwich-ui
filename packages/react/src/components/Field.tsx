@@ -7,11 +7,7 @@ import { createSlotRecipeComponentFactory } from "../utilities/panda";
 
 const fieldFactory = createSlotRecipeComponentFactory(field);
 
-export const Field = fieldFactory.createProviderComponent(
-  ArkField.Root,
-  "root",
-  "Field",
-);
+export const Field = fieldFactory.createProviderComponent(ArkField.Root, "root", "Field");
 export type FieldProps = ComponentProps<typeof Field>;
 export type FieldRef = ComponentRef<typeof Field>;
 

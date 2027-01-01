@@ -20,8 +20,7 @@ coverage/
 
 # Editors & IDEs
 .idea/
-.vscode/*
-!.vscode/settings.json
+.vscode/
 
 # OS
 .DS_Store

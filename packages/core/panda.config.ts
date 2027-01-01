@@ -2,7 +2,7 @@ import { defineConfig } from "@pandacss/dev";
 import presetBase from "@pandacss/preset-base";
 import presetPanda from "@pandacss/preset-panda";
 
-import sandwichUIPreset from "./src/preset";
+import { sandwichUIPreset } from "./src/preset";
 
 export default defineConfig({
   forceImportExtension: true,

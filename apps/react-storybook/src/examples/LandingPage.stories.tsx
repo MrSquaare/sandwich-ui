@@ -33,7 +33,7 @@ export const Default = meta.story({
       <Navigation sticky>
         <NavigationList position={"left"}>
           <NavigationBrand asChild>
-            <a href={"#"}>Acme Cloud</a>
+            <a href={"#top"}>Acme Cloud</a>
           </NavigationBrand>
         </NavigationList>
         <NavigationList position={"center"}>
@@ -44,9 +44,7 @@ export const Default = meta.story({
             <NavigationLink href={"#pricing"}>Pricing</NavigationLink>
           </NavigationItem>
           <NavigationItem>
-            <NavigationLink href={"#documentation"}>
-              Documentation
-            </NavigationLink>
+            <NavigationLink href={"#documentation"}>Documentation</NavigationLink>
           </NavigationItem>
         </NavigationList>
         <NavigationList position={"right"}>
@@ -88,9 +86,7 @@ export const Default = meta.story({
             w: "100%",
           })}
         >
-          <div
-            className={css({ alignItems: "center", display: "flex", gap: "2" })}
-          >
+          <div className={css({ alignItems: "center", display: "flex", gap: "2" })}>
             <Badge>NEW REGION</Badge>
             <span className={css({ fontSize: "sm", fontWeight: "600" })}>
               Mumbai region is now available!
@@ -114,8 +110,8 @@ export const Default = meta.story({
               fontWeight: "500",
             })}
           >
-            A fast, secure, and reliable developer platform to host servers,
-            databases, and microservices with simple tools.
+            A fast, secure, and reliable developer platform to host servers, databases, and
+            microservices with simple tools.
           </p>
 
           <div className={css({ display: "flex", gap: "4" })}>
@@ -131,8 +127,7 @@ export const Default = meta.story({
             <CardSection>
               <CardTitle>Active Instances</CardTitle>
               <CardDescription>
-                Real-time status updates of your active virtual machines on Acme
-                Cloud.
+                Real-time status updates of your active virtual machines on Acme Cloud.
               </CardDescription>
             </CardSection>
             <CardSeparator />
@@ -157,11 +152,7 @@ export const Default = meta.story({
                       justifyContent: "space-between",
                     })}
                   >
-                    <span
-                      className={css({ fontSize: "xs", fontWeight: "800" })}
-                    >
-                      US-EAST-1
-                    </span>
+                    <span className={css({ fontSize: "xs", fontWeight: "800" })}>US-EAST-1</span>
                     <Badge>ONLINE</Badge>
                   </div>
                   <div>
@@ -191,14 +182,8 @@ export const Default = meta.story({
                       <AvatarImage src={"https://i.pravatar.cc/150?img=33"} />
                     </Avatar>
                     <div>
-                      <div
-                        className={css({ fontSize: "sm", fontWeight: "700" })}
-                      >
-                        John Doe
-                      </div>
-                      <div
-                        className={css({ color: "text.muted", fontSize: "xs" })}
-                      >
+                      <div className={css({ fontSize: "sm", fontWeight: "700" })}>John Doe</div>
+                      <div className={css({ color: "text.muted", fontSize: "xs" })}>
                         Systems Engineer
                       </div>
                     </div>
@@ -220,17 +205,11 @@ export const Default = meta.story({
                       justifyContent: "space-between",
                     })}
                   >
-                    <span
-                      className={css({ fontSize: "xs", fontWeight: "800" })}
-                    >
-                      EU-WEST-1
-                    </span>
+                    <span className={css({ fontSize: "xs", fontWeight: "800" })}>EU-WEST-1</span>
                     <Badge>ONLINE</Badge>
                   </div>
                   <div>
-                    <h3 className={css({ fontSize: "lg", fontWeight: "900" })}>
-                      acme-db-replica
-                    </h3>
+                    <h3 className={css({ fontSize: "lg", fontWeight: "900" })}>acme-db-replica</h3>
                     <p
                       className={css({
                         color: "text.muted",
@@ -254,14 +233,8 @@ export const Default = meta.story({
                       <AvatarImage src={"https://i.pravatar.cc/150?img=47"} />
                     </Avatar>
                     <div>
-                      <div
-                        className={css({ fontSize: "sm", fontWeight: "700" })}
-                      >
-                        Alex Smith
-                      </div>
-                      <div
-                        className={css({ color: "text.muted", fontSize: "xs" })}
-                      >
+                      <div className={css({ fontSize: "sm", fontWeight: "700" })}>Alex Smith</div>
+                      <div className={css({ color: "text.muted", fontSize: "xs" })}>
                         Database Administrator
                       </div>
                     </div>
@@ -295,9 +268,7 @@ export const Default = meta.story({
           })}
         >
           <div className={css({ textAlign: "center" })}>
-            <h2
-              className={css({ fontSize: "3xl", fontWeight: "900", mb: "3" })}
-            >
+            <h2 className={css({ fontSize: "3xl", fontWeight: "900", mb: "3" })}>
               High Performance Cloud Infrastructure
             </h2>
             <p
@@ -305,8 +276,7 @@ export const Default = meta.story({
                 color: "text.muted",
               })}
             >
-              Acme Cloud provides developer-first hosting services with solid
-              uptime guarantees.
+              Acme Cloud provides developer-first hosting services with solid uptime guarantees.
             </p>
           </div>
 
@@ -321,8 +291,8 @@ export const Default = meta.story({
               <CardSection>
                 <CardTitle>Global Edge Network</CardTitle>
                 <CardDescription>
-                  Deploy your virtual servers closer to your clients for minimal
-                  network response delay.
+                  Deploy your virtual servers closer to your clients for minimal network response
+                  delay.
                 </CardDescription>
               </CardSection>
             </Card>
@@ -331,8 +301,8 @@ export const Default = meta.story({
               <CardSection>
                 <CardTitle>Built-in Security</CardTitle>
                 <CardDescription>
-                  Every server features automated SSL certificates, custom
-                  firewalls, and DDoS mitigation.
+                  Every server features automated SSL certificates, custom firewalls, and DDoS
+                  mitigation.
                 </CardDescription>
               </CardSection>
             </Card>
@@ -341,8 +311,7 @@ export const Default = meta.story({
               <CardSection>
                 <CardTitle>Developer APIs</CardTitle>
                 <CardDescription>
-                  Automate resource creation and management tasks using our HTTP
-                  REST API.
+                  Automate resource creation and management tasks using our HTTP REST API.
                 </CardDescription>
               </CardSection>
             </Card>
@@ -380,8 +349,7 @@ export const Default = meta.story({
           >
             <CardTitle>Build your cloud fleet today.</CardTitle>
             <CardDescription>
-              Configure, deploy, and scale virtual hardware resources with Acme
-              Cloud dashboard.
+              Configure, deploy, and scale virtual hardware resources with Acme Cloud dashboard.
             </CardDescription>
             <Button size={"lg"}>Get Started Free</Button>
           </CardSection>

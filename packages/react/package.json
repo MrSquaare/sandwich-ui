@@ -6,6 +6,9 @@
     "url": "git+https://github.com/MrSquaare/sandwich-ui.git",
     "directory": "packages/react"
   },
+  "files": [
+    "dist"
+  ],
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
@@ -16,36 +19,27 @@
       "import": "./dist/index.mjs"
     }
   },
-  "files": [
-    "dist"
-  ],
   "scripts": {
     "dev": "tsdown --watch",
     "prebuild": "del-cli dist/",
     "build": "tsdown",
-    "check": "eslint . && prettier --check .",
-    "check:fix": "eslint . --fix && prettier --write .",
     "clean": "del-cli dist/ node_modules/.cache/"
   },
   "dependencies": {
     "@ark-ui/react": "^5.40.3"
   },
+  "devDependencies": {
+    "@sandwich-ui/core": "workspace:*",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "del-cli": "8.0.1",
+    "rollup-plugin-visualizer": "7.3.0",
+    "tsdown": "0.23.13",
+    "typescript": "6.0.3"
+  },
   "peerDependencies": {
     "@sandwich-ui/core": "workspace:*",
     "react": "^18.0.0 || ^19.0.0",
     "react-dom": "^18.0.0 || ^19.0.0"
-  },
-  "devDependencies": {
-    "@sandwich-ui/core": "workspace:*",
-    "@sandwich-ui/eslint-config": "workspace:*",
-    "@sandwich-ui/eslint-config-react": "workspace:*",
-    "@types/react": "19.3.4",
-    "@types/react-dom": "19.3.0",
-    "del-cli": "8.0.1",
-    "eslint": "9.39.5",
-    "prettier": "3.10.3",
-    "rollup-plugin-visualizer": "7.3.0",
-    "tsdown": "0.23.13",
-    "typescript": "6.0.3"
   }
 }

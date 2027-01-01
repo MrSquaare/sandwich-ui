@@ -33,7 +33,7 @@ jobs:
         run: pnpm run build
 
       - name: Lint and format
-        run: pnpm run root:check && pnpm run check
+        run: pnpm run lint
 
   docker:
     name: Build Docker Image (${{ matrix.app }})

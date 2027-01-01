@@ -1,15 +1,13 @@
 {
-  "private": true,
   "name": "@sandwich-ui/react-storybook",
   "version": "0.3.1",
+  "private": true,
   "type": "module",
   "scripts": {
     "dev": "storybook dev -p 6006",
     "prebuild": "del-cli storybook-static/",
     "build": "storybook build",
     "preview": "vite preview --outDir storybook-static/",
-    "check": "eslint . && prettier --check .",
-    "check:fix": "eslint . --fix && prettier --write .",
     "clean": "del-cli storybook-static/ styled-system/ node_modules/.cache/"
   },
   "dependencies": {
@@ -20,8 +18,6 @@
   "devDependencies": {
     "@pandacss/dev": "2.8.0",
     "@sandwich-ui/core": "workspace:*",
-    "@sandwich-ui/eslint-config": "workspace:*",
-    "@sandwich-ui/eslint-config-react": "workspace:*",
     "@storybook/addon-a11y": "11.1.2",
     "@storybook/addon-docs": "11.1.2",
     "@storybook/addon-links": "11.1.2",
@@ -31,10 +27,7 @@
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.4.0",
     "del-cli": "8.0.1",
-    "eslint": "9.39.5",
-    "eslint-plugin-storybook": "11.1.2",
     "postcss": "8.5.35",
-    "prettier": "3.10.3",
     "storybook": "11.1.2",
     "typescript": "6.0.3",
     "vite": "8.4.6"

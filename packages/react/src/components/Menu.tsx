@@ -7,11 +7,7 @@ import { createSlotRecipeComponentFactory } from "../utilities/panda";
 
 const menuFactory = createSlotRecipeComponentFactory(menu);
 
-export const Menu = menuFactory.createProviderComponent(
-  ArkMenu.MenuRoot,
-  "root",
-  "Menu",
-);
+export const Menu = menuFactory.createProviderComponent(ArkMenu.MenuRoot, "root", "Menu");
 export type MenuProps = ComponentProps<typeof Menu>;
 export type MenuRef = ComponentRef<typeof Menu>;
 
@@ -39,11 +35,7 @@ export const MenuContent = menuFactory.createConsumerComponent(
 export type MenuContentProps = ComponentProps<typeof MenuContent>;
 export type MenuContentRef = ComponentRef<typeof MenuContent>;
 
-export const MenuItem = menuFactory.createConsumerComponent(
-  ArkMenu.MenuItem,
-  "item",
-  "MenuItem",
-);
+export const MenuItem = menuFactory.createConsumerComponent(ArkMenu.MenuItem, "item", "MenuItem");
 export type MenuItemProps = ComponentProps<typeof MenuItem>;
 export type MenuItemRef = ComponentRef<typeof MenuItem>;
 
