@@ -13,8 +13,7 @@
     "clean": "turbo clean --continue && del-cli node_modules/.cache/ .turbo/ **/*/.turbo/",
     "deps:update": "taze",
     "deps:upgrade": "taze -w",
-    "ci:version": "changeset version && pnpm install --no-frozen-lockfile",
-    "release": "changeset publish"
+    "ci:version": "changeset version && pnpm install --no-frozen-lockfile"
   },
   "devDependencies": {
     "@changesets/changelog-github": "2.0.1",

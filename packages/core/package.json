@@ -1,6 +1,11 @@
 {
   "name": "@sandwich-ui/core",
   "version": "0.2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MrSquaare/sandwich-ui.git",
+    "directory": "packages/core"
+  },
   "type": "module",
   "exports": {
     "./style.css": "./dist/style.css",
