@@ -65,7 +65,7 @@
     "@pandacss/preset-panda": "2.8.0",
     "concurrently": "10.1.0",
     "del-cli": "8.0.1",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "peerDependencies": {
     "@pandacss/dev": "^2.0.0"

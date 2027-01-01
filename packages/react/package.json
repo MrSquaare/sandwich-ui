@@ -35,7 +35,7 @@
     "del-cli": "8.0.1",
     "rollup-plugin-visualizer": "7.3.0",
     "tsdown": "0.23.13",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "peerDependencies": {
     "@sandwich-ui/core": "workspace:*",
