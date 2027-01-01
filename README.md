@@ -2,42 +2,79 @@
 
 A tasty UI kit
 
-## Table of Contents
+## Table of contents
 
 - [About](#about)
+  - [Built with](#built-with)
 - [Getting started](#getting-started)
+  - [Prerequisites](#prerequisites)
   - [Installation](#installation)
-- [Using](#using)
+- [Usage](#usage)
 - [Contributing](#contributing)
+- [Security](#security)
 - [License](#license)
 
 ## About
 
-Sandwich UI is a UI kit used for my personal projects.
+Sandwich UI is the UI kit of MrSquaare's personal projects.
 
-This repository is a [monorepo](https://en.wikipedia.org/wiki/Monorepo), powered by [Turborepo](https://turborepo.org/).
-
-It is composed of multiple packages:
+This repository is a monorepo:
 
 - [Core library](packages/core)
 - [React library](packages/react)
-- [React storybook](apps/react-storybook)
-- [Docs](apps/docs)
+- [Documentation](apps/docs)
+- [React Storybook](apps/react-storybook)
+- [ESLint configuration](packages/eslint-config)
+- [ESLint configuration for React](packages/eslint-config-react)
+
+### Built with
+
+- [Panda CSS](https://panda-css.com/)
+- [Ark UI](https://ark-ui.com/)
+- [React](https://react.dev/)
+- [Starlight](https://starlight.astro.build/)
+- [Storybook](https://storybook.js.org/)
+- [Turborepo](https://turborepo.com/)
 
 ## Getting started
 
-- [Core library](apps/docs/src/content/docs/core/getting-started.mdx)
-- [React library](apps/docs/src/content/docs/react/getting-started.mdx)
+### Prerequisites
 
-## Using
+1. Install [React](https://react.dev/) 18 or later
+2. Install [Panda CSS](https://panda-css.com/docs/overview/getting-started#installation)
 
-- [Core library](apps/docs/src/content/docs/core/using.mdx)
-- [React library](apps/docs/src/content/docs/react/using.mdx)
+### Installation
+
+1. Install the packages:
+
+```shell
+npm install @sandwich-ui/core @sandwich-ui/react
+```
+
+2. Configure Panda CSS: see [Getting started with Sandwich UI React](https://sandwich-ui.mrsquaare.fr/react/getting-started/).
+
+## Usage
+
+Use a component:
+
+```jsx
+import { Button } from "@sandwich-ui/react";
+
+function Example() {
+  return <Button>Click me</Button>;
+}
+```
+
+See the [Sandwich UI documentation](https://sandwich-ui.mrsquaare.fr/) and the [React Storybook](https://sb-sandwich-ui.mrsquaare.fr/).
 
 ## Contributing
 
-Bug reports, feature requests, other issues and pull requests are welcome.
-See [CONTRIBUTING.md](CONTRIBUTING.md) for more information.
+Bug reports, feature requests, and pull requests are welcome.
+See the [Contributing Guide](CONTRIBUTING.md).
+
+## Security
+
+See the [Security Policy](SECURITY.md).
 
 ## License
 

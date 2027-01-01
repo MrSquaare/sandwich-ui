@@ -35,19 +35,19 @@
     "react-dom": "^18.0.0 || ^19.0.0"
   },
   "devDependencies": {
-    "@pandacss/dev": "^1.11.3",
+    "@pandacss/dev": "1.11.3",
     "@sandwich-ui/core": "workspace:*",
     "@sandwich-ui/eslint-config": "workspace:*",
     "@sandwich-ui/eslint-config-react": "workspace:*",
     "@sandwich-ui/styled-system": "./styled-system",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
-    "concurrently": "^10.0.3",
-    "del-cli": "^7.0.0",
-    "eslint": "^9.39.4",
-    "prettier": "^3.8.4",
-    "rollup-plugin-visualizer": "^7.0.1",
-    "tsdown": "^0.22.3",
-    "typescript": "~6.0.3"
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "concurrently": "10.0.3",
+    "del-cli": "7.0.0",
+    "eslint": "9.39.4",
+    "prettier": "3.8.4",
+    "rollup-plugin-visualizer": "7.0.1",
+    "tsdown": "0.22.3",
+    "typescript": "6.0.3"
   }
 }
