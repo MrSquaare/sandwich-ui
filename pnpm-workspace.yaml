@@ -23,3 +23,5 @@ minimumReleaseAgeExclude:
   - "@turbo/windows-64@2.10.0"
   - "@turbo/windows-arm64@2.10.0"
   - turbo@2.10.0
+
+savePrefix: ""

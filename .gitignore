@@ -1,20 +1,27 @@
-# Environment
-**/.env*
+# Node.js
+node_modules/
 
-# Node
-**/node_modules/
+# pnpm
+.pnpm-store/
 
 # Turborepo
-**/.turbo/
+.turbo/
 
-# Editors and IDEs
+# Build & test outputs
+dist/
+coverage/
+
+# Logs
+*.log
+
+# Environment
+.env*
+!.env.example
+
+# Editors & IDEs
 .idea/
 .vscode/*
-!.vscode/extensions.json
-!.vscode/launch.json
 !.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/*.code-snippets
 
-# macOS
+# OS
 .DS_Store
