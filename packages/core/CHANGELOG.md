@@ -1,5 +1,15 @@
 # @sandwich-ui/core
 
+## 0.3.0
+
+### Minor Changes
+
+- [#44](https://github.com/MrSquaare/sandwich-ui/pull/44) [`9bf20a8`](https://github.com/MrSquaare/sandwich-ui/commit/9bf20a8c8fec3fe2e6f9b999167aeb686d89a9b2) Thanks [@MrSquaare](https://github.com/MrSquaare)! - Require Panda CSS 2, and replace the preset, the plugin, and the local `@sandwich-ui/styled-system` package with the `designSystem: "@sandwich-ui/core"` option. Import the styled system from `@sandwich-ui/core`, such as `@sandwich-ui/core/css`
+
+### Patch Changes
+
+- [#32](https://github.com/MrSquaare/sandwich-ui/pull/32) [`c3021fb`](https://github.com/MrSquaare/sandwich-ui/commit/c3021fbe7f23feb58e59c178a970f78ebcfea03e) Thanks [@MrSquaare](https://github.com/MrSquaare)! - Document the installation and usage in the README
+
 ## 0.2.0
 
 ### Minor Changes
