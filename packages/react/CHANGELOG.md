@@ -1,5 +1,11 @@
 # @sandwich-ui/react
 
+## 0.6.1
+
+### Patch Changes
+
+- [#48](https://github.com/MrSquaare/sandwich-ui/pull/48) [`945103b`](https://github.com/MrSquaare/sandwich-ui/commit/945103b66944a2baca49bcf957dd5fffef588b06) Thanks [@MrSquaare](https://github.com/MrSquaare)! - Ignore an undefined `className` instead of rendering it as a class
+
 ## 0.6.0
 
 ### Minor Changes
