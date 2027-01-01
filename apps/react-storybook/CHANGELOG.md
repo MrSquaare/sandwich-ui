@@ -1,5 +1,12 @@
 # @sandwich-ui/react-storybook
 
+## 0.3.1
+
+### Patch Changes
+
+- Updated dependencies [[`9bf20a8`](https://github.com/MrSquaare/sandwich-ui/commit/9bf20a8c8fec3fe2e6f9b999167aeb686d89a9b2), [`9bf20a8`](https://github.com/MrSquaare/sandwich-ui/commit/9bf20a8c8fec3fe2e6f9b999167aeb686d89a9b2), [`c3021fb`](https://github.com/MrSquaare/sandwich-ui/commit/c3021fbe7f23feb58e59c178a970f78ebcfea03e), [`9bf20a8`](https://github.com/MrSquaare/sandwich-ui/commit/9bf20a8c8fec3fe2e6f9b999167aeb686d89a9b2)]:
+  - @sandwich-ui/react@0.6.0
+
 ## 0.3.0
 
 ### Minor Changes
