@@ -41,7 +41,7 @@ This repository is a monorepo:
 ### Prerequisites
 
 1. Install [React](https://react.dev/) 18 or later
-2. Install [Panda CSS](https://panda-css.com/docs/overview/getting-started#installation)
+2. Install [Panda CSS](https://panda-css.com/docs/get-started/cli) 2
 
 ### Installation
 

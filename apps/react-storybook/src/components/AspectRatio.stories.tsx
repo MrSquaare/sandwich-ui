@@ -1,8 +1,8 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
 import { AspectRatio } from "@sandwich-ui/react";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   argTypes: {
     ratio: {
       control: "number",
@@ -11,13 +11,9 @@ const meta = {
   component: AspectRatio,
   tags: ["autodocs"],
   title: "Components/AspectRatio",
-} satisfies Meta<typeof AspectRatio>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     ratio: 16 / 9,
   },
@@ -34,4 +30,4 @@ export const Default: Story = {
       />
     </AspectRatio>
   ),
-};
+});

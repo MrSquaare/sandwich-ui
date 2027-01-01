@@ -1,7 +1,7 @@
 import type { ComponentProps, ComponentRef } from "react";
 
 import * as ArkAvatar from "@ark-ui/react/avatar";
-import { avatar } from "@sandwich-ui/styled-system/recipes";
+import { avatar } from "@sandwich-ui/core/recipes";
 
 import { createSlotRecipeComponentFactory } from "../utilities/panda";
 

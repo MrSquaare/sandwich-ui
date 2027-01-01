@@ -1,10 +1,13 @@
 import "./preview.css";
 
-import type { Preview } from "@storybook/react-vite";
+import addonA11y from "@storybook/addon-a11y";
+import addonDocs from "@storybook/addon-docs";
+import addonLinks from "@storybook/addon-links";
+import addonThemes, { withThemeByClassName } from "@storybook/addon-themes";
+import { definePreview } from "@storybook/react-vite";
 
-import { withThemeByClassName } from "@storybook/addon-themes";
-
-const preview: Preview = {
+export default definePreview({
+  addons: [addonDocs(), addonLinks(), addonA11y(), addonThemes()],
   decorators: [
     withThemeByClassName({
       defaultTheme: "light",
@@ -15,9 +18,6 @@ const preview: Preview = {
     }),
   ],
   parameters: {
-    backgrounds: {
-      disabled: true,
-    },
     controls: {
       matchers: {
         color: /(background|color)$/i,
@@ -25,6 +25,4 @@ const preview: Preview = {
       },
     },
   },
-};
-
-export default preview;
+});

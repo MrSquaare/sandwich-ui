@@ -9,7 +9,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ### Install and setup Panda CSS
 
-See the [Panda CSS documentation](https://panda-css.com/docs/overview/getting-started#installation) for installation and setup instructions.
+Sandwich UI requires Panda CSS 2. See the [Panda CSS documentation](https://panda-css.com/docs/get-started/cli) for installation and setup instructions.
 
 ### Install the dependencies
 
@@ -39,29 +39,15 @@ pnpm install @sandwich-ui/core @sandwich-ui/react
 
 ### Update the `panda.config.ts`
 
-```ts
+Set Sandwich UI as the design system:
+
+```ts title="panda.config.ts"
 import { defineConfig } from "@pandacss/dev";
-import sandwichUIPlugin from "@sandwich-ui/core/plugin";
-import sandwichUIPreset from "@sandwich-ui/core/preset";
 
 export default defineConfig({
-  importMap: "@sandwich-ui/styled-system",
+  designSystem: "@sandwich-ui/core",
   include: ["**/*.{js,jsx,ts,tsx}"],
-  plugins: [sandwichUIPlugin],
-  preflight: true,
-  presets: ["@pandacss/dev/presets", sandwichUIPreset],
-  outdir: "styled-system",
 });
 ```
 
-### Link the styled-system package
-
-Add the local `styled-system` directory as a dependency in your `package.json` to enable module resolution for the `@sandwich-ui/styled-system` package name:
-
-```json
-{
-  "dependencies": {
-    "@sandwich-ui/styled-system": "file:./styled-system"
-  }
-}
-```
+See [Consume with Panda](https://panda-css.com/docs/design-systems/consume-with-panda) in the Panda CSS documentation to extend the theme.

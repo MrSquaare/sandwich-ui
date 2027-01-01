@@ -1,7 +1,7 @@
 import type { ComponentProps, ComponentRef } from "react";
 
 import * as ArkTooltip from "@ark-ui/react/tooltip";
-import { tooltip } from "@sandwich-ui/styled-system/recipes";
+import { tooltip } from "@sandwich-ui/core/recipes";
 
 import { createSlotRecipeComponentFactory } from "../utilities/panda";
 

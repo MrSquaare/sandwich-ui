@@ -1,5 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
 import {
   Field,
   FieldErrorText,
@@ -10,17 +8,15 @@ import {
   Textarea,
 } from "@sandwich-ui/react";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   component: Field,
   tags: ["autodocs"],
   title: "Components/Field",
-} satisfies Meta<typeof Field>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   render: () => (
     <Field>
       <FieldLabel>Label</FieldLabel>
@@ -29,9 +25,9 @@ export const Default: Story = {
       <FieldErrorText>Error text</FieldErrorText>
     </Field>
   ),
-};
+});
 
-export const Invalid: Story = {
+export const Invalid = meta.story({
   render: () => (
     <Field invalid>
       <FieldLabel>Label</FieldLabel>
@@ -40,9 +36,9 @@ export const Invalid: Story = {
       <FieldErrorText>Error text</FieldErrorText>
     </Field>
   ),
-};
+});
 
-export const Disabled: Story = {
+export const Disabled = meta.story({
   render: () => (
     <Field disabled>
       <FieldLabel>Label</FieldLabel>
@@ -50,9 +46,9 @@ export const Disabled: Story = {
       <FieldHelperText>Helper text</FieldHelperText>
     </Field>
   ),
-};
+});
 
-export const TextareaStory: Story = {
+export const TextareaStory = meta.story({
   name: "Textarea",
   render: () => (
     <Field>
@@ -61,9 +57,9 @@ export const TextareaStory: Story = {
       <FieldHelperText>Helper text</FieldHelperText>
     </Field>
   ),
-};
+});
 
-export const SelectStory: Story = {
+export const SelectStory = meta.story({
   name: "Select",
   render: () => (
     <Field>
@@ -80,4 +76,4 @@ export const SelectStory: Story = {
       <FieldHelperText>Helper text</FieldHelperText>
     </Field>
   ),
-};
+});

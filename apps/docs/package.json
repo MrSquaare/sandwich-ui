@@ -14,18 +14,18 @@
     "clean": "del-cli dist/ .astro/"
   },
   "dependencies": {
-    "@astrojs/check": "0.9.9",
-    "@astrojs/starlight": "0.41.1",
-    "astro": "7.0.2",
-    "sharp": "0.34.5",
+    "@astrojs/check": "0.9.12",
+    "@astrojs/starlight": "0.43.4",
+    "astro": "7.5.5",
+    "sharp": "0.35.6",
     "typescript": "6.0.3"
   },
   "devDependencies": {
     "@sandwich-ui/eslint-config": "workspace:*",
-    "del-cli": "7.0.0",
-    "eslint": "9.39.4",
+    "del-cli": "8.0.1",
+    "eslint": "9.39.5",
     "eslint-plugin-astro": "1.7.0",
-    "prettier": "3.8.4",
-    "vite": "8.1.0"
+    "prettier": "3.10.3",
+    "vite": "8.4.6"
   }
 }

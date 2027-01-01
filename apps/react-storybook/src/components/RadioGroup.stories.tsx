@@ -1,5 +1,4 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
+import { radioGroup } from "@sandwich-ui/core/recipes";
 import {
   RadioGroup,
   RadioGroupItem,
@@ -8,9 +7,10 @@ import {
   RadioGroupItemText,
   RadioGroupLabel,
 } from "@sandwich-ui/react";
-import { radioGroup } from "@sandwich-ui/styled-system/recipes";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   argTypes: {
     size: {
       control: "select",
@@ -20,13 +20,9 @@ const meta = {
   component: RadioGroup,
   tags: ["autodocs"],
   title: "Components/RadioGroup",
-} satisfies Meta<typeof RadioGroup>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     size: "md",
   },
@@ -50,4 +46,4 @@ export const Default: Story = {
       </RadioGroupItem>
     </RadioGroup>
   ),
-};
+});

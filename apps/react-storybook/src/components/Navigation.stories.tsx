@@ -1,5 +1,4 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
+import { css } from "@sandwich-ui/core/css";
 import {
   Avatar,
   AvatarFallback,
@@ -15,22 +14,19 @@ import {
   NavigationLink,
   NavigationList,
 } from "@sandwich-ui/react";
-import { css } from "@sandwich-ui/styled-system/css";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   component: Navigation,
   parameters: {
     layout: "centered",
   },
   tags: ["autodocs"],
   title: "Components/Navigation",
-} satisfies Meta<typeof Navigation>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   decorators: [
     (Story) => (
       <div style={{ width: "800px" }}>
@@ -77,9 +73,9 @@ export const Default: Story = {
       </NavigationList>
     </Navigation>
   ),
-};
+});
 
-export const CenteredLinks: Story = {
+export const CenteredLinks = meta.story({
   decorators: [
     (Story) => (
       <div style={{ width: "800px" }}>
@@ -128,9 +124,9 @@ export const CenteredLinks: Story = {
       </NavigationList>
     </Navigation>
   ),
-};
+});
 
-export const Sticky: Story = {
+export const Sticky = meta.story({
   args: {
     sticky: true,
   },
@@ -161,4 +157,4 @@ export const Sticky: Story = {
       </NavigationList>
     </Navigation>
   ),
-};
+});

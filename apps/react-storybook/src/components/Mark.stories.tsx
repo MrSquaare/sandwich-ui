@@ -1,18 +1,14 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
 import { Mark } from "@sandwich-ui/react";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   component: Mark,
   tags: ["autodocs"],
   title: "Components/Mark",
-} satisfies Meta<typeof Mark>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     children: "highlighted text",
   },
@@ -21,4 +17,4 @@ export const Default: Story = {
       This is an example of <Mark {...args} /> inside a sentence.
     </p>
   ),
-};
+});

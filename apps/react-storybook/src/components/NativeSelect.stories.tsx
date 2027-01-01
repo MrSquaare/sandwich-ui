@@ -1,9 +1,9 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
+import { select } from "@sandwich-ui/core/recipes";
 import { NativeSelect } from "@sandwich-ui/react";
-import { select } from "@sandwich-ui/styled-system/recipes";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   argTypes: {
     size: {
       control: "select",
@@ -13,13 +13,9 @@ const meta = {
   component: NativeSelect,
   tags: ["autodocs"],
   title: "Components/NativeSelect",
-} satisfies Meta<typeof NativeSelect>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     defaultValue: "",
     size: "md",
@@ -34,4 +30,4 @@ export const Default: Story = {
       <option value={"3"}>Option 3</option>
     </NativeSelect>
   ),
-};
+});

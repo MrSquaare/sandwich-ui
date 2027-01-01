@@ -1,5 +1,4 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
+import { css } from "@sandwich-ui/core/css";
 import {
   Button,
   Card,
@@ -31,18 +30,15 @@ import {
   SwitchThumb,
   Textarea,
 } from "@sandwich-ui/react";
-import { css } from "@sandwich-ui/styled-system/css";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   parameters: {
     layout: "centered",
   },
   title: "Examples/Form",
-} satisfies Meta;
-
-export default meta;
-
-type Story = StoryObj<typeof meta>;
+});
 
 const CheckIcon = () => (
   <svg
@@ -59,7 +55,7 @@ const CheckIcon = () => (
   </svg>
 );
 
-export const Default: Story = {
+export const Default = meta.story({
   render: () => (
     <div>
       <Card>
@@ -261,4 +257,4 @@ export const Default: Story = {
       </Card>
     </div>
   ),
-};
+});

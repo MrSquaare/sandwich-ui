@@ -1,7 +1,7 @@
 import type { ComponentProps, ComponentRef } from "react";
 
 import { Checkbox as ArkCheckbox } from "@ark-ui/react/checkbox";
-import { checkbox } from "@sandwich-ui/styled-system/recipes";
+import { checkbox } from "@sandwich-ui/core/recipes";
 
 import { createSlotRecipeComponentFactory } from "../utilities/panda";
 

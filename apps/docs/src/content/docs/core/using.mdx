@@ -8,7 +8,7 @@ import { Aside } from "@astrojs/starlight/components";
 ## Using the styled system
 
 ```js
-import { css } from "@sandwich-ui/styled-system/css";
+import { css } from "@sandwich-ui/core/css";
 
 function Example() {
   return `<p class="${css({ fontSize: "lg" })}">Lorem ipsum</p>`;
@@ -18,7 +18,7 @@ function Example() {
 ## Using a recipe
 
 ```js
-import { button } from "@sandwich-ui/styled-system/recipes";
+import { button } from "@sandwich-ui/core/recipes";
 
 function Example() {
   return `<button class="${button()}">Click me</button>`;

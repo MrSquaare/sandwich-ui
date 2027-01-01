@@ -1,7 +1,7 @@
 import type { ComponentProps, ComponentRef } from "react";
 
 import { RadioGroup as ArkRadioGroup } from "@ark-ui/react/radio-group";
-import { radioGroup } from "@sandwich-ui/styled-system/recipes";
+import { radioGroup } from "@sandwich-ui/core/recipes";
 
 import { createSlotRecipeComponentFactory } from "../utilities/panda";
 

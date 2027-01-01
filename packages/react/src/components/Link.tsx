@@ -1,5 +1,5 @@
 import { ark } from "@ark-ui/react";
-import { link } from "@sandwich-ui/styled-system/recipes";
+import { link } from "@sandwich-ui/core/recipes";
 
 import { createRecipeComponent } from "../utilities/panda";
 

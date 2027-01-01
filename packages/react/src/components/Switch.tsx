@@ -1,7 +1,7 @@
 import type { ComponentProps, ComponentRef } from "react";
 
 import { Switch as ArkSwitch } from "@ark-ui/react/switch";
-import { switchRecipe } from "@sandwich-ui/styled-system/recipes";
+import { switchRecipe } from "@sandwich-ui/core/recipes";
 
 import { createSlotRecipeComponentFactory } from "../utilities/panda";
 

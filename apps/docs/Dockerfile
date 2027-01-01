@@ -22,7 +22,7 @@ COPY ./apps/docs ./apps/docs
 RUN pnpm build
 
 
-FROM nginx:1.30.9-alpine3.24@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce AS production
+FROM nginx:1.31.11-alpine3.24@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8 AS production
 
 COPY --from=build /usr/src/app/apps/docs/dist/ /usr/share/nginx/html
 

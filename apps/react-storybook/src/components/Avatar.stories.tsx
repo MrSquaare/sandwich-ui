@@ -1,9 +1,9 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
+import { avatar } from "@sandwich-ui/core/recipes";
 import { Avatar, AvatarFallback, AvatarImage } from "@sandwich-ui/react";
-import { avatar } from "@sandwich-ui/styled-system/recipes";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   argTypes: {
     size: {
       control: "select",
@@ -16,13 +16,9 @@ const meta = {
   },
   tags: ["autodocs"],
   title: "Components/Avatar",
-} satisfies Meta<typeof Avatar>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     size: "md",
   },
@@ -32,9 +28,9 @@ export const Default: Story = {
       <AvatarImage src={"https://i.pravatar.cc/300"} />
     </Avatar>
   ),
-};
+});
 
-export const Fallback: Story = {
+export const Fallback = meta.story({
   args: {
     size: "md",
   },
@@ -44,4 +40,4 @@ export const Fallback: Story = {
       <AvatarImage src={"https://404.mrsquaare.fr"} />
     </Avatar>
   ),
-};
+});
