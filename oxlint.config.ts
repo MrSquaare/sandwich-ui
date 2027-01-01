@@ -1,4 +1,6 @@
-import { base, react, storybook } from "@mrsquaare/config/oxlint";
+import { base } from "@mrsquaare/config/oxlint/base";
+import { react } from "@mrsquaare/config/oxlint/react";
+import { storybook } from "@mrsquaare/config/oxlint/storybook";
 import { defineConfig } from "oxlint";
 
 export default defineConfig({

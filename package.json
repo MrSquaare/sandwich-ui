@@ -16,8 +16,9 @@
   "devDependencies": {
     "@changesets/changelog-github": "2.0.1",
     "@changesets/cli": "3.2.0",
-    "@mrsquaare/config": "0.1.0",
+    "@mrsquaare/config": "0.2.0",
     "del-cli": "8.0.1",
+    "eslint-plugin-storybook": "11.1.2",
     "oxfmt": "0.85.0",
     "oxlint": "1.100.0",
     "oxlint-tsgolint": "7.1.2000",
