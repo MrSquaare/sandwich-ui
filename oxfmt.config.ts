@@ -1,6 +1,8 @@
+import { base } from "@mrsquaare/config/oxfmt";
 import { defineConfig } from "oxfmt";
 
 export default defineConfig({
+  ...base,
   ignorePatterns: [
     ".agents/**",
     "**/CHANGELOG.md",
@@ -10,15 +12,4 @@ export default defineConfig({
     "packages/react/stats.html",
     "pnpm-lock.yaml",
   ],
-  sortImports: {
-    groups: [
-      "type-import",
-      ["value-builtin", "value-external"],
-      ["type-parent", "type-sibling", "type-index"],
-      ["value-parent", "value-sibling", "value-index"],
-      "unknown",
-    ],
-    newlinesBetween: true,
-    order: "asc",
-  },
 });
