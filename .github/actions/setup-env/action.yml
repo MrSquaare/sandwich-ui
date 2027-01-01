@@ -2,9 +2,10 @@ name: Setup environment
 description: Setup environment
 
 inputs:
-  registry-url:
-    description: npm registry to authenticate to with the NODE_AUTH_TOKEN environment variable
+  cache:
+    description: Whether to restore and save the pnpm store cache
     required: false
+    default: "true"
 
 runs:
   using: composite
@@ -17,8 +18,7 @@ runs:
       uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
       with:
         node-version-file: .nvmrc
-        cache: pnpm
-        registry-url: ${{ inputs.registry-url }}
+        cache: ${{ inputs.cache == 'true' && 'pnpm' || '' }}
 
     - name: Install dependencies
       shell: bash
