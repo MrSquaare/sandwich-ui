@@ -4,9 +4,8 @@
   "version": "0.3.0",
   "type": "module",
   "scripts": {
-    "predev": "panda codegen",
-    "dev": "storybook dev -p 6006 --no-open",
-    "prebuild": "del-cli storybook-static/ && panda codegen",
+    "dev": "storybook dev -p 6006",
+    "prebuild": "del-cli storybook-static/",
     "build": "storybook build",
     "preview": "vite preview --outDir storybook-static/",
     "check": "eslint . && prettier --check .",
@@ -15,12 +14,11 @@
   },
   "dependencies": {
     "@sandwich-ui/react": "workspace:*",
-    "@sandwich-ui/styled-system": "./styled-system",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@pandacss/dev": "1.11.3",
+    "@pandacss/dev": "2.8.0",
     "@sandwich-ui/core": "workspace:*",
     "@sandwich-ui/eslint-config": "workspace:*",
     "@sandwich-ui/eslint-config-react": "workspace:*",

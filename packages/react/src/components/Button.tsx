@@ -1,7 +1,7 @@
 import type { ComponentProps, ComponentRef } from "react";
 
 import { ark } from "@ark-ui/react";
-import { button } from "@sandwich-ui/styled-system/recipes";
+import { button } from "@sandwich-ui/core/recipes";
 
 import { createRecipeComponent } from "../utilities/panda";
 

@@ -1,9 +1,9 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
+import { badge } from "@sandwich-ui/core/recipes";
 import { Badge } from "@sandwich-ui/react";
-import { badge } from "@sandwich-ui/styled-system/recipes";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   argTypes: {
     color: {
       control: "select",
@@ -24,17 +24,13 @@ const meta = {
   },
   tags: ["autodocs"],
   title: "Components/Badge",
-} satisfies Meta<typeof Badge>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     children: "Badge",
     color: "primary",
     size: "md",
     type: "filled",
   },
-};
+});

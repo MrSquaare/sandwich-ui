@@ -1,5 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
 import {
   Tooltip,
   TooltipContent,
@@ -7,20 +5,18 @@ import {
   TooltipTrigger,
 } from "@sandwich-ui/react";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   component: Tooltip,
   parameters: {
     layout: "centered",
   },
   tags: ["autodocs"],
   title: "Components/Tooltip",
-} satisfies Meta<typeof Tooltip>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   render: (args) => (
     <Tooltip {...args}>
       <TooltipTrigger>Tooltip</TooltipTrigger>
@@ -29,4 +25,4 @@ export const Default: Story = {
       </TooltipPositioner>
     </Tooltip>
   ),
-};
+});

@@ -1,6 +1,6 @@
 # @sandwich-ui/core
 
-Styles of Sandwich UI, as a Panda CSS preset and plugin.
+Styles of Sandwich UI, as a Panda CSS design system.
 
 ## Installation
 
@@ -11,7 +11,7 @@ npm install @sandwich-ui/core
 ## Usage
 
 ```js
-import { button } from "@sandwich-ui/styled-system/recipes";
+import { button } from "@sandwich-ui/core/recipes";
 
 function Example() {
   return `<button class="${button()}">Click me</button>`;

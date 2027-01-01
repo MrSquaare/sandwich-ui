@@ -1,10 +1,10 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
+import { button } from "@sandwich-ui/core/recipes";
 import { Button } from "@sandwich-ui/react";
-import { button } from "@sandwich-ui/styled-system/recipes";
 import { fn } from "storybook/test";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   args: {
     onClick: fn(),
   },
@@ -28,17 +28,13 @@ const meta = {
   },
   tags: ["autodocs"],
   title: "Components/Button",
-} satisfies Meta<typeof Button>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     children: "Button",
     color: "primary",
     size: "md",
     variant: "filled",
   },
-};
+});

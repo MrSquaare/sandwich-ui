@@ -1,14 +1,16 @@
 import { defineConfig } from "@pandacss/dev";
+import presetBase from "@pandacss/preset-base";
+import presetPanda from "@pandacss/preset-panda";
 
 import sandwichUIPreset from "./src/preset";
 
 export default defineConfig({
-  importMap: "@sandwich-ui/core",
+  forceImportExtension: true,
   include: ["./src/**/*.ts"],
-  outdir: "styled-system",
+  outdir: "dist/styled-system",
   prefix: "sw",
   preflight: true,
-  presets: ["@pandacss/dev/presets", sandwichUIPreset],
+  presets: [presetBase, presetPanda, sandwichUIPreset],
   staticCss: {
     recipes: "*",
   },

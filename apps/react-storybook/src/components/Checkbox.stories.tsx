@@ -1,6 +1,6 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import type { SVGProps } from "react";
 
+import { checkbox } from "@sandwich-ui/core/recipes";
 import {
   Checkbox,
   CheckboxControl,
@@ -8,7 +8,8 @@ import {
   CheckboxIndicator,
   CheckboxLabel,
 } from "@sandwich-ui/react";
-import { checkbox } from "@sandwich-ui/styled-system/recipes";
+
+import preview from "../../.storybook/preview";
 
 const CheckIcon = (props: SVGProps<SVGSVGElement>) => (
   <svg
@@ -34,7 +35,7 @@ const MinusIcon = (props: SVGProps<SVGSVGElement>) => (
   </svg>
 );
 
-const meta = {
+const meta = preview.meta({
   argTypes: {
     size: {
       control: "select",
@@ -44,13 +45,9 @@ const meta = {
   component: Checkbox,
   tags: ["autodocs"],
   title: "Components/Checkbox",
-} satisfies Meta<typeof Checkbox>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     size: "md",
   },
@@ -65,9 +62,9 @@ export const Default: Story = {
       <CheckboxHiddenInput />
     </Checkbox>
   ),
-};
+});
 
-export const Indeterminate: Story = {
+export const Indeterminate = meta.story({
   args: {
     checked: "indeterminate",
     size: "md",
@@ -83,4 +80,4 @@ export const Indeterminate: Story = {
       <CheckboxHiddenInput />
     </Checkbox>
   ),
-};
+});

@@ -1,5 +1,4 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
+import { switchRecipe } from "@sandwich-ui/core/recipes";
 import {
   Switch,
   SwitchControl,
@@ -7,9 +6,10 @@ import {
   SwitchLabel,
   SwitchThumb,
 } from "@sandwich-ui/react";
-import { switchRecipe } from "@sandwich-ui/styled-system/recipes";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   argTypes: {
     size: {
       control: "select",
@@ -19,13 +19,9 @@ const meta = {
   component: Switch,
   tags: ["autodocs"],
   title: "Components/Switch",
-} satisfies Meta<typeof Switch>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   args: {
     size: "md",
   },
@@ -38,9 +34,9 @@ export const Default: Story = {
       <SwitchHiddenInput />
     </Switch>
   ),
-};
+});
 
-export const Checked: Story = {
+export const Checked = meta.story({
   args: {
     defaultChecked: true,
     size: "md",
@@ -54,9 +50,9 @@ export const Checked: Story = {
       <SwitchHiddenInput />
     </Switch>
   ),
-};
+});
 
-export const Disabled: Story = {
+export const Disabled = meta.story({
   args: {
     disabled: true,
     size: "md",
@@ -70,4 +66,4 @@ export const Disabled: Story = {
       <SwitchHiddenInput />
     </Switch>
   ),
-};
+});

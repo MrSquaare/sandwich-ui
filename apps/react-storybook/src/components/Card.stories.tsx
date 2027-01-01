@@ -1,5 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
 import {
   Card,
   CardDescription,
@@ -8,20 +6,18 @@ import {
   CardTitle,
 } from "@sandwich-ui/react";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   component: Card,
   parameters: {
     layout: "centered",
   },
   tags: ["autodocs"],
   title: "Components/Card",
-} satisfies Meta<typeof Card>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   decorators: [
     (Story) => (
       <div style={{ minWidth: "400px" }}>
@@ -39,9 +35,9 @@ export const Default: Story = {
       <CardSection>Footer</CardSection>
     </Card>
   ),
-};
+});
 
-export const WithSeparator: Story = {
+export const WithSeparator = meta.story({
   decorators: [
     (Story) => (
       <div style={{ minWidth: "400px" }}>
@@ -61,4 +57,4 @@ export const WithSeparator: Story = {
       <CardSection>Footer</CardSection>
     </Card>
   ),
-};
+});

@@ -1,7 +1,7 @@
 import type { ComponentProps, ComponentRef } from "react";
 
 import { Field as ArkField } from "@ark-ui/react/field";
-import { select } from "@sandwich-ui/styled-system/recipes";
+import { select } from "@sandwich-ui/core/recipes";
 
 import { createRecipeComponent } from "../utilities/panda";
 

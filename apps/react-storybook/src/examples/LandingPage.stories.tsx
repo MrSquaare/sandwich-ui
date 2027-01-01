@@ -1,5 +1,4 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
+import { css } from "@sandwich-ui/core/css";
 import {
   Avatar,
   AvatarFallback,
@@ -18,20 +17,17 @@ import {
   NavigationLink,
   NavigationList,
 } from "@sandwich-ui/react";
-import { css } from "@sandwich-ui/styled-system/css";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   parameters: {
     layout: "fullscreen",
   },
   title: "Examples/Landing Page",
-} satisfies Meta;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   render: () => (
     <div>
       <Navigation sticky>
@@ -396,4 +392,4 @@ export const Default: Story = {
       </footer>
     </div>
   ),
-};
+});

@@ -1,5 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
-
 import {
   Button,
   Menu,
@@ -11,20 +9,18 @@ import {
 } from "@sandwich-ui/react";
 import { fn } from "storybook/test";
 
-const meta = {
+import preview from "../../.storybook/preview";
+
+const meta = preview.meta({
   component: Menu,
   parameters: {
     layout: "centered",
   },
   tags: ["autodocs"],
   title: "Components/Menu",
-} satisfies Meta<typeof Menu>;
+});
 
-export default meta;
-
-type Story = StoryObj<typeof meta>;
-
-export const Default: Story = {
+export const Default = meta.story({
   render: (args) => (
     <Menu {...args}>
       <MenuTrigger>
@@ -45,9 +41,9 @@ export const Default: Story = {
       </MenuPositioner>
     </Menu>
   ),
-};
+});
 
-export const WithSeparator: Story = {
+export const WithSeparator = meta.story({
   render: (args) => (
     <Menu {...args}>
       <MenuTrigger>
@@ -70,4 +66,4 @@ export const WithSeparator: Story = {
       </MenuPositioner>
     </Menu>
   ),
-};
+});
