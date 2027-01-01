@@ -24,8 +24,6 @@ This repository is a monorepo:
 - [React library](packages/react)
 - [Documentation](apps/docs)
 - [React Storybook](apps/react-storybook)
-- [ESLint configuration](packages/eslint-config)
-- [ESLint configuration for React](packages/eslint-config-react)
 
 ### Built with
 

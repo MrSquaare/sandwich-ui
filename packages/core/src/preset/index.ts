@@ -5,7 +5,7 @@ import { keyframes } from "./keyframes";
 import { recipes, slotRecipes } from "./recipes";
 import { semanticTokens, tokens } from "./tokens";
 
-const preset = definePreset({
+export const sandwichUIPreset = definePreset({
   globalCss,
   name: "sandwich-ui",
   theme: {
@@ -18,5 +18,3 @@ const preset = definePreset({
     },
   },
 });
-
-export default preset;

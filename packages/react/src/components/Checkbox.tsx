@@ -40,7 +40,5 @@ export type CheckboxIndicatorProps = ComponentProps<typeof CheckboxIndicator>;
 export type CheckboxIndicatorRef = ComponentRef<typeof CheckboxIndicator>;
 
 export const CheckboxHiddenInput = ArkCheckbox.HiddenInput;
-export type CheckboxHiddenInputProps = ComponentProps<
-  typeof CheckboxHiddenInput
->;
+export type CheckboxHiddenInputProps = ComponentProps<typeof CheckboxHiddenInput>;
 export type CheckboxHiddenInputRef = ComponentRef<typeof CheckboxHiddenInput>;

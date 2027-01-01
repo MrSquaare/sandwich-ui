@@ -5,10 +5,6 @@ import { select } from "@sandwich-ui/core/recipes";
 
 import { createRecipeComponent } from "../utilities/panda";
 
-export const NativeSelect = createRecipeComponent(
-  select,
-  ArkField.Select,
-  "NativeSelect",
-);
+export const NativeSelect = createRecipeComponent(select, ArkField.Select, "NativeSelect");
 export type NativeSelectProps = ComponentProps<typeof NativeSelect>;
 export type NativeSelectRef = ComponentRef<typeof NativeSelect>;

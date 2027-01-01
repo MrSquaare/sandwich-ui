@@ -1,10 +1,4 @@
-import {
-  Card,
-  CardDescription,
-  CardSection,
-  CardSeparator,
-  CardTitle,
-} from "@sandwich-ui/react";
+import { Card, CardDescription, CardSection, CardSeparator, CardTitle } from "@sandwich-ui/react";
 
 import preview from "../../.storybook/preview";
 

@@ -1,9 +1,6 @@
 import { defineRecipe } from "@pandacss/dev";
 
-import {
-  shadowActiveEffectHelper,
-  shadowHoverEffectHelper,
-} from "../helpers/effects";
+import { shadowActiveEffectHelper, shadowHoverEffectHelper } from "../helpers/effects";
 import { shadowTokens } from "../preset/tokens";
 
 export const buttonRecipe = defineRecipe({

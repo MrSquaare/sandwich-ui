@@ -6,6 +6,9 @@
     "url": "git+https://github.com/MrSquaare/sandwich-ui.git",
     "directory": "packages/core"
   },
+  "files": [
+    "dist"
+  ],
   "type": "module",
   "exports": {
     "./style.css": "./dist/style.css",
@@ -46,9 +49,6 @@
       "types": "./dist/styled-system/types/index.d.ts"
     }
   },
-  "files": [
-    "dist"
-  ],
   "scripts": {
     "predev": "panda codegen",
     "dev:codegen": "panda codegen --watch",
@@ -57,22 +57,17 @@
     "dev": "conc npm:dev:codegen npm:dev:lib npm:dev:css",
     "prebuild": "del-cli dist/",
     "build": "panda codegen && panda lib --files './**/*.{js,mjs}' && panda cssgen -o dist/style.css",
-    "check": "eslint . && prettier --check .",
-    "check:fix": "eslint . --fix && prettier --write .",
     "clean": "del-cli dist/ node_modules/.cache/"
-  },
-  "peerDependencies": {
-    "@pandacss/dev": "^2.0.0"
   },
   "devDependencies": {
     "@pandacss/dev": "2.8.0",
     "@pandacss/preset-base": "2.8.0",
     "@pandacss/preset-panda": "2.8.0",
-    "@sandwich-ui/eslint-config": "workspace:*",
     "concurrently": "10.1.0",
     "del-cli": "8.0.1",
-    "eslint": "9.39.5",
-    "prettier": "3.10.3",
     "typescript": "6.0.3"
+  },
+  "peerDependencies": {
+    "@pandacss/dev": "^2.0.0"
   }
 }

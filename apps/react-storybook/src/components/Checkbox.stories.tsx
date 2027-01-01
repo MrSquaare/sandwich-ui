@@ -12,25 +12,13 @@ import {
 import preview from "../../.storybook/preview";
 
 const CheckIcon = (props: SVGProps<SVGSVGElement>) => (
-  <svg
-    fill={"none"}
-    stroke={"currentColor"}
-    strokeWidth={4}
-    viewBox={"0 0 24 24"}
-    {...props}
-  >
+  <svg fill={"none"} stroke={"currentColor"} strokeWidth={4} viewBox={"0 0 24 24"} {...props}>
     <polyline points={"20 6 9 17 4 12"} />
   </svg>
 );
 
 const MinusIcon = (props: SVGProps<SVGSVGElement>) => (
-  <svg
-    fill={"none"}
-    stroke={"currentColor"}
-    strokeWidth={4}
-    viewBox={"0 0 24 24"}
-    {...props}
-  >
+  <svg fill={"none"} stroke={"currentColor"} strokeWidth={4} viewBox={"0 0 24 24"} {...props}>
     <line x1={"5"} x2={"19"} y1={"12"} y2={"12"} />
   </svg>
 );

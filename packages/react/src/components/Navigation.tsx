@@ -3,16 +3,9 @@ import type { ComponentProps, ComponentRef } from "react";
 import { ark } from "@ark-ui/react";
 import { navigation, navigationList } from "@sandwich-ui/core/recipes";
 
-import {
-  createRecipeComponent,
-  createSlotRecipeComponentFactory,
-} from "../utilities/panda";
+import { createRecipeComponent, createSlotRecipeComponentFactory } from "../utilities/panda";
 
-export const Navigation = createRecipeComponent(
-  navigation,
-  ark.nav,
-  "Navigation",
-);
+export const Navigation = createRecipeComponent(navigation, ark.nav, "Navigation");
 
 export type NavigationProps = ComponentProps<typeof Navigation>;
 export type NavigationRef = ComponentRef<typeof Navigation>;

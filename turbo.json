@@ -8,30 +8,14 @@
     },
     "build": {
       "dependsOn": ["^build"],
-      "outputs": [
-        "dist/",
-        ".astro/",
-        "storybook-static/",
-        "node_modules/.cache/"
-      ]
+      "outputs": ["dist/", ".astro/", "storybook-static/", "node_modules/.cache/"]
     },
     "preview": {
       "cache": false
     },
-    "check": {
-      "cache": false
-    },
-    "check:fix": {
-      "cache": false
-    },
     "clean": {
       "cache": false,
-      "outputs": [
-        "dist/",
-        ".astro/",
-        "storybook-static/",
-        "node_modules/.cache/"
-      ]
+      "outputs": ["dist/", ".astro/", "storybook-static/", "node_modules/.cache/"]
     }
   }
 }

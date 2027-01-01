@@ -1,7 +1,7 @@
 {
-  "private": true,
   "name": "@sandwich-ui/docs",
   "version": "0.3.0",
+  "private": true,
   "type": "module",
   "scripts": {
     "dev": "astro dev",
@@ -9,8 +9,6 @@
     "build": "astro check && astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "check": "eslint . && prettier --check .",
-    "check:fix": "eslint . --fix && prettier --write .",
     "clean": "del-cli dist/ .astro/"
   },
   "dependencies": {
@@ -21,11 +19,7 @@
     "typescript": "6.0.3"
   },
   "devDependencies": {
-    "@sandwich-ui/eslint-config": "workspace:*",
     "del-cli": "8.0.1",
-    "eslint": "9.39.5",
-    "eslint-plugin-astro": "1.7.0",
-    "prettier": "3.10.3",
     "vite": "8.4.6"
   }
 }

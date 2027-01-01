@@ -5,10 +5,6 @@ import { textarea } from "@sandwich-ui/core/recipes";
 
 import { createRecipeComponent } from "../utilities/panda";
 
-export const Textarea = createRecipeComponent(
-  textarea,
-  ArkField.Textarea,
-  "Textarea",
-);
+export const Textarea = createRecipeComponent(textarea, ArkField.Textarea, "Textarea");
 export type TextareaProps = ComponentProps<typeof Textarea>;
 export type TextareaRef = ComponentRef<typeof Textarea>;
