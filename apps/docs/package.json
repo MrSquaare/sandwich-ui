@@ -18,13 +18,13 @@
     "@astrojs/starlight": "0.43.4",
     "astro": "7.5.5",
     "sharp": "0.35.6",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "devDependencies": {
     "@sandwich-ui/eslint-config": "workspace:*",
     "del-cli": "8.0.1",
-    "eslint": "9.39.5",
-    "eslint-plugin-astro": "1.7.0",
+    "eslint": "10.17.0",
+    "eslint-plugin-astro": "3.2.3",
     "prettier": "3.10.3",
     "vite": "8.4.6"
   }

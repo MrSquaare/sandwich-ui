@@ -31,12 +31,12 @@
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.4.0",
     "del-cli": "8.0.1",
-    "eslint": "9.39.5",
+    "eslint": "10.17.0",
     "eslint-plugin-storybook": "11.1.2",
     "postcss": "8.5.35",
     "prettier": "3.10.3",
     "storybook": "11.1.2",
-    "typescript": "6.0.3",
+    "typescript": "7.1.2",
     "vite": "8.4.6"
   }
 }
